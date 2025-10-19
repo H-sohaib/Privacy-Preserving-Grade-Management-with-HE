@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  homomorphic-encryption:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: he-grade-system
+    stdin_open: true
+    tty: true
+    volumes:
+      # Mount results and keys to persist data
+      - ./results:/app/results
+      - ./secure_keys:/app/secure_keys
+      - ./grades.csv:/app/grades.csv
+      # Mount source for development (optional - comment out for production)
+      - ./src:/app/src
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=Africa/Casablanca
+    networks:
+      - he-network
+
+networks:
+  he-network:
+    driver: bridge

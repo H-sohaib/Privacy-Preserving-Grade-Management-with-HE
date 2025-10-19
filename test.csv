@@ -1,0 +1,83 @@
+student_id,student_name,grade,course
+S001,Youssef Alami,16.5,Programmation Orientée Objet
+S002,Fatima Zahra Bennani,18.0,Programmation Orientée Objet
+S003,Mohammed El Idrissi,12.5,Programmation Orientée Objet
+S004,Salma Tazi,15.75,Programmation Orientée Objet
+S005,Amine Chakir,14.25,Programmation Orientée Objet
+S006,Nada Lahlou,17.5,Programmation Orientée Objet
+S007,Karim Senhaji,13.0,Programmation Orientée Objet
+S008,Hiba Chraibi,16.0,Programmation Orientée Objet
+S009,Omar Fassi,11.5,Programmation Orientée Objet
+S010,Zineb Berrada,19.0,Programmation Orientée Objet
+S011,Mehdi Amrani,10.75,Programmation Orientée Objet
+S012,Sophia Kadiri,15.5,Programmation Orientée Objet
+S013,Tarik Ouazzani,14.0,Programmation Orientée Objet
+S014,Imane Benkirane,17.25,Programmation Orientée Objet
+S015,Younes Skalli,12.75,Programmation Orientée Objet
+S016,Laila Benchekroun,16.75,Programmation Orientée Objet
+S017,Hamza Tounsi,13.5,Programmation Orientée Objet
+S018,Amina El Fassi,18.5,Programmation Orientée Objet
+S019,Reda Benjelloun,11.0,Programmation Orientée Objet
+S020,Rim Chaoui,15.0,Programmation Orientée Objet
+S021,Said El Yamani,14.5,Structures de Données
+S022,Khadija Mouline,16.25,Structures de Données
+S023,Adil Zniber,12.0,Structures de Données
+S024,Samira Bouhaddou,17.0,Structures de Données
+S025,Yassine Lazrak,13.75,Structures de Données
+S026,Hanae Sabri,15.25,Structures de Données
+S027,Rachid Sefiani,10.5,Structures de Données
+S028,Leila Alaoui,18.25,Structures de Données
+S029,Bilal Naciri,14.75,Structures de Données
+S030,Noura El Khattabi,16.5,Structures de Données
+S031,Ismail Boussaid,11.75,Structures de Données
+S032,Meryem Filali,17.75,Structures de Données
+S033,Ayoub Lamrani,13.25,Structures de Données
+S034,Ghita Rahhali,15.75,Structures de Données
+S035,Saad Moussaoui,12.5,Structures de Données
+S036,Dounia Zouiten,16.0,Structures de Données
+S037,Othmane Hadri,14.25,Structures de Données
+S038,Siham Kettani,17.5,Structures de Données
+S039,Zakaria Tahiri,10.0,Structures de Données
+S040,Hajar Tazi,15.5,Structures de Données
+S041,Hicham Benmoussa,13.0,Base de Données
+S042,Safae Benali,18.0,Base de Données
+S043,Abdelilah Semlali,11.25,Base de Données
+S044,Widad Lazrak,16.75,Base de Données
+S045,Mustapha Benjelloun,14.5,Base de Données
+S046,Asmae Cherkaoui,17.25,Base de Données
+S047,Soufiane Berrada,12.75,Base de Données
+S048,Rajae Idrissi,15.0,Base de Données
+S049,Hassan El Amrani,10.75,Base de Données
+S050,Ilham Chraibi,19.0,Base de Données
+S051,Nabil Alaoui,13.5,Base de Données
+S052,Salma Tazi,16.25,Base de Données
+S053,Jamal Bennani,14.0,Base de Données
+S054,Ikram Fassi,17.0,Base de Données
+S055,Aziz Senhaji,11.5,Base de Données
+S056,Houda Kadiri,15.75,Base de Données
+S057,Mehdi El Ouafi,12.25,Base de Données
+S058,Nisrine Skalli,18.5,Base de Données
+S059,Anas Berrada,10.25,Base de Données
+S060,Kawtar Lahlou,14.75,Base de Données
+S061,Driss Fassi Fihri,15.25,Réseaux Informatiques
+S062,Loubna Moussaoui,17.5,Réseaux Informatiques
+S063,Kamal Benkirane,11.0,Réseaux Informatiques
+S064,Malika Ouazzani,16.0,Réseaux Informatiques
+S065,Badr Tounsi,13.75,Réseaux Informatiques
+S066,Zineb Benjelloun,18.25,Réseaux Informatiques
+S067,Hamid Chaoui,12.5,Réseaux Informatiques
+S068,Fatima El Yamani,15.5,Réseaux Informatiques
+S069,Khalid Mouline,10.75,Réseaux Informatiques
+S070,Meriem Zniber,17.75,Réseaux Informatiques
+S071,Abderrahim Bouhaddou,14.25,Réseaux Informatiques
+S072,Nawal Lazrak,16.5,Réseaux Informatiques
+S073,Youssef Sabri,11.75,Réseaux Informatiques
+S074,Souad Sefiani,19.0,Réseaux Informatiques
+S075,Mohamed Alaoui,13.0,Réseaux Informatiques
+S076,Latifa Naciri,15.0,Réseaux Informatiques
+S077,Ahmed El Khattabi,12.0,Réseaux Informatiques
+S078,Samia Boussaid,17.25,Réseaux Informatiques
+S079,Fouad Filali,10.5,Réseaux Informatiques
+S080,Karima Lamrani,14.5,Réseaux Informatiques
+S081,Rachid Rahhali,16.75,Systèmes d'Exploitation
+S082,Amina Moussaoui,18.0,Systèmes d'Exploitation
